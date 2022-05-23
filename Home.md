@@ -8,7 +8,7 @@
 
 ### **OVERVIEW**
 
-### **[Method ]()**
+### **[Method ](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Method-for-DRPBind)**
 
 ### **BENCHMARKING**
 
