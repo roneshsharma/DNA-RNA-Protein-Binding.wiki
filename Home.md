@@ -15,7 +15,7 @@
 
 ### **DATASETS**
 
-Train data
+[Train data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TrainingDataset.txt)
 
 
 Test data
