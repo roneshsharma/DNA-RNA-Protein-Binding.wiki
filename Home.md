@@ -8,7 +8,7 @@
 
 ### **OVERVIEW**
 
-### **Method [Method ]()**
+### **[Method ]()**
 
 ### **BENCHMARKING**
 
