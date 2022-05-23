@@ -2,7 +2,7 @@
 -	Predictors
 
 1. DRPBind [download page]().
-1. DeepDRPBind [download page]().
+2. DeepDRPBind [download page]().
 
 
 
