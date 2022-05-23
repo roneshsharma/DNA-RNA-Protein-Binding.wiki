@@ -18,9 +18,9 @@
 [Train data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TrainingDataset.txt)
 
 
-Test data
+[Test data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TestDataset.txt)
 
-
+[Combined data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/Combined%20data.txt)
 
 ### **OUTPUT**
 
