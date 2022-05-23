@@ -1,4 +1,4 @@
-**DRPBind – Prediction of DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence**
+### **DRPBind – Prediction of DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence**
 
 
 Ronesh Sharma1, Tatsuhiko Tsunoda2,3,4 and Alok Sharma2,3,5, *
