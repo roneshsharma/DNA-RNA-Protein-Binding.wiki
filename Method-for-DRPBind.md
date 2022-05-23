@@ -1,4 +1,4 @@
-**DRPBind – Prediction of DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence*
+**DRPBind – Prediction of DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence**
 
 Ronesh Sharma<sup>1</sup>,  Tatsuhiko Tsunoda<sup>2,3,4</sup> and Alok Sharma<sup>2,3,5,*</sup>  
 1. School of Electrical and Electronics Engineering, Fiji National University, Suva, Fiji
@@ -9,10 +9,9 @@ Ronesh Sharma<sup>1</sup>,  Tatsuhiko Tsunoda<sup>2,3,4</sup> and Alok Sharma<su
 
 '*' To whom correspondence should be addressed.
 
-Email addresses:
-[sharmaronesh@yahoo.com](mailto:sharmaronesh@yahoo.com)
-1. DRPBind [download page]().
-TT: [tsunoda@bs.s.u-tokyo.ac.jp](mailto:tsunoda@bs.s.u-tokyo.ac.jp)
+Email addresses:                   
+RS: [sharmaronesh@yahoo.com](mailto:sharmaronesh@yahoo.com)                                                      
+TT: [tsunoda@bs.s.u-tokyo.ac.jp](mailto:tsunoda@bs.s.u-tokyo.ac.jp)            
 AS: [alok.fj@gmail.com](mailto:alok.fj@gmail.com)
 
 Abstract
