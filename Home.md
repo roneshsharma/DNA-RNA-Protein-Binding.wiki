@@ -23,7 +23,8 @@
 [Combined data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/Combined%20data.txt)
 
 ### **OUTPUT**
-[Sample](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DRPbind_ouput.txt)
+[DRPbind_ouput](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DRPbind_ouput.txt)
+[DeepDRPbind_ouput](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DeepDRPbind_ouput.txt)
 
 ### **CITATION**
 
