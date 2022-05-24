@@ -1,23 +1,19 @@
 ### **Welcome to the DRPBind overview page: DRPBind is developed to predict DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence.**
-### **Predictor**
+### **Predictor**   
 
 [DRPBind and  DeepDRPbind](https://1drv.ms/u/s!AgYzkr19G8BKtYU222A5c6m4hZyiqw?e=gS6Ow4).
 
 [Installation]()
 
-### **[Method ](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Method-for-DRPBind)**
+### **Method**  
+[Please click here](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Method-for-DRPBind)
 
 ### **BENCHMARKING**
 
-
 ### **DATASETS**
-
-[Train data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TrainingDataset.txt)
-
-
-[Test data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TestDataset.txt)
-
-[Combined data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/Combined%20data.txt)
+[Train data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TrainingDataset.txt)    
+[Test data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TestDataset.txt)   
+[Combined data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/Combined%20data.txt)   
 
 ### **OUTPUT**
 [DRPbind_ouput](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DRPbind_ouput.txt)     
