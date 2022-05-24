@@ -1,7 +1,7 @@
 ### **Welcome to the DRPBind overview page: DRPBind is developed to predict DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence.**
 -	Predictors
 
-[DRPBind and  DeepDRPbind]().
+[DRPBind and  DeepDRPbind](https://1drv.ms/u/s!AgYzkr19G8BKtYU222A5c6m4hZyiqw?e=gS6Ow4).
 
 ### **OVERVIEW**
 
