@@ -3,10 +3,10 @@
 
 [DRPBind and  DeepDRPbind](https://1drv.ms/u/s!AgYzkr19G8BKtYU222A5c6m4hZyiqw?e=gS6Ow4).
 
-[Installation]( )
+[Installation](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Installation)
 
 ### **Method**  
-[Please click here](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Method-for-DRPBind)
+[Overview of DRPBind and  DeepDRPbind](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Method-for-DRPBind)
 
 ### **BENCHMARKING**
 
