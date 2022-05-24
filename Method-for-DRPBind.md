@@ -12,7 +12,7 @@ Ronesh Sharma<sup>1</sup>,  Tatsuhiko Tsunoda<sup>2,3,4</sup> and Alok Sharma<su
 Email addresses:                   
 RS: [sharmaronesh@yahoo.com](mailto:sharmaronesh@yahoo.com)                                                      
 TT: [tsunoda@bs.s.u-tokyo.ac.jp](mailto:tsunoda@bs.s.u-tokyo.ac.jp)            
-AS: [alok.fj@gmail.com](mailto:alok.fj@gmail.com)
+AS: [alok.sharma@griffith.edu.au](mailto:alok.sharma@griffith.edu.au)
 
 **Overview of the prediction scheme**
 ![Figure 1](https://user-images.githubusercontent.com/20813691/169943302-3d8ddbb3-fba2-4690-86ce-c8bc94e40bf9.jpg)
