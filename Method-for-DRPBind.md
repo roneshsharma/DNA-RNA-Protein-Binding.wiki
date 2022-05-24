@@ -15,4 +15,4 @@ TT: [tsunoda@bs.s.u-tokyo.ac.jp](mailto:tsunoda@bs.s.u-tokyo.ac.jp)
 AS: [alok.fj@gmail.com](mailto:alok.fj@gmail.com)
 
 **Overview of the prediction scheme**
-![](https://1drv.ms/u/s!AgYzkr19G8BKtYU4x2vp65YhNVaCwA?e=536j2g)
+
