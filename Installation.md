@@ -8,11 +8,11 @@ The predictor is available as a standalone package written and tested in MATLAB.
 # **Installation**
 To install DRPBind_and_DeepDRPbind on Ubuntu system
 
--	Unpack:  unzip DRPBind_and_DeepDRPbind.zip
+-	Unpack:  unzip DRPBind_and_DeepDRPbind.zip    
                  cd DRPBind_and_DeepDRPbind
 
 # **Usage:**
-In Ubuntu terminal type: matlab -nodisplay < Start_Prediction.m
+In Ubuntu terminal type: matlab -nodisplay < Start_Prediction.m    
 Or open and simulate 'Start_Prediction.m' from MATLAB GUI.
 
 # **Input files:** 
