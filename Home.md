@@ -12,7 +12,7 @@
 AUC performances of the predictors:
 |Predictors	|Protein-binding|DNA-binding|RNA-binding|
 | ------------- | ------------- |-------------|-------------|
-|DeepDISOBind   |0.771 |0.746 | 0.736|
+|DeepDISOBind   |0.771 |0.736 | 0.746|
 |DRNBind(proposed)  |0.765 |0.780 | 0.747|
 |DeepDRNBind(proposed)  |- |-|-|
 
