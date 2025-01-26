@@ -15,6 +15,8 @@ To install DRPBind_and_DeepDRPbind on Ubuntu system
 In Ubuntu terminal type: matlab -nodisplay < Start_Prediction.m    
 Or open and simulate 'Start_Prediction.m' from MATLAB GUI.
 
+For updated version of DRPBind, use Start_Prediction_new.m 
+
 # **Input files:** 
 1. 'input.fasta' - Protein sequence fasta file, to be provided by user
 2. 'PSSM.txt' - PSSM profile for the given sequence to be extracted by user using psiblast with nr database
@@ -24,6 +26,10 @@ Or open and simulate 'Start_Prediction.m' from MATLAB GUI.
 Before running the 'Start_Prediction.m' file, all the above 4 files should be placed in the 'DRPBind_and_DeepDRPbind' folder and the 'properties.txt' file in the DRPBind_and_DeepDRPbind folder must be updated as follow:
 - line 6 with the full path of libsvm-3.22/matlab folder
 - line 2, 4, 8 and 10 can be accordingly updated if users extract PSSM profiles, HMM profiles and spider2 files, otherwise no update of the lines required. Note: if PSSM.txt, HMM.txt and spider2 files are to be extracted for the given sequence, then in 'Start_Prediction.m' file , uncomment the lines 23, 31 and 39.
+
+
+# **Output files:** 
+Text file, DRPbind_ouput.txt and DeepDRPbind_ouput.txt will be saved in DRPBind_and_DeepDRPbind folder after Start_Prediction.m execution
 
 ###  Installing other compilers using command line:
  sudo apt-get install gawk
