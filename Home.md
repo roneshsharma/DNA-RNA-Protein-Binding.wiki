@@ -3,7 +3,7 @@
 
 [DRPBind Web Server coming soon](https:).
 
-[Download DRPBind and  DeepDRPbind](https://1drv.ms/u/s!AgYzkr19G8BKtYU222A5c6m4hZyiqw?e=acVinG).
+[Download DRPBind and  DeepDRPbind](https:).
 
 [Installation](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Installation)
 
