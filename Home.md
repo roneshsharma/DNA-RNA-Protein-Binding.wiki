@@ -1,14 +1,12 @@
-### **Welcome to the DRPBind  and  DeepDRPbind overview page: DRPBind  and  DeepDRPbind is developed to predict DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence.**
+### **Welcome to the DRPBind overview page: DRPBind  is developed to predict DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence.**
 ### **Predictor**   
 
-[DRPBind Web Server coming soon](https:).
-
-[Download DRPBind and  DeepDRPbind](https:).
+[Download DRPBindv2](https:).
 
 [Installation](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Installation)
 
 ### **Method**  
-[Overview of DRPBind and  DeepDRPbind](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Method-for-DRPBind)
+[Overview of DRPBindv2](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Method-for-DRPBind)
 
 ### **BENCHMARKING**
 AUC performances of the predictors:
