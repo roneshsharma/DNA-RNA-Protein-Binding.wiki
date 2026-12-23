@@ -1,7 +1,7 @@
 ### **Welcome to the DRPBind overview page: DRPBind  is developed to predict DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence.**
 ### **Predictor**   
 
-[Download DRPBindv2](https:).
+[Download DRPBindv2](https://zenodo.org/records/25520711).
 
 [Installation](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Installation)
 
