@@ -1,6 +1,6 @@
 **DRPBind – Prediction of DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence**
 
-Ronesh Sharma<sup>1</sup>, Piero Carninci<sup>3,4</sup> and Alok Sharma<sup>4,5,6,7,*</sup>  
+Ronesh Sharma<sup>1</sup>, Abel Chandra<sup>2</sup>, Piero Carninci<sup>3,4</sup> and Alok Sharma<sup>4,5,6,7,*</sup>  
 1. School of Electrical and Electronics Engineering, Fiji National University, Suva, Fiji
 2. School of Information and Communication Technology, Griffith University, 170 Kessels Rd, 4111 Brisbane, Australia
 3. Genomics Research Center, Functional Genomics Programme at Human Technopole, Milan, Italy
