@@ -13,17 +13,17 @@ AUC performances of the predictors:
 |Predictors	|Protein-binding|DNA-binding|RNA-binding|
 | ------------- | ------------- |-------------|-------------|
 |DeepDISOBind   |0.771 |0.736 | 0.746|
-|DRNBind  |0.779 |0.780 | 0.773|
+|DRNBindv1  |0.779 |0.780 | 0.773|
+|DRNBindv2  |0.863 |0.788 | 0.870|
 
 
 ### **DATASETS**
 [Train data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TrainingDataset.txt)    
 [Test data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TestDataset.txt)   
-[Combined data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/Combined%20data.txt)   
 
 ### **OUTPUT**
-[DRPbind_ouput](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DRPbind_ouput.txt)     
-[DeepDRPbind_ouput](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DeepDRPbind_ouput.txt)
+[DRPbindv2_ouput](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DRPbindv2_ouput.txt)     
+
 
 ### **CITATION**
 Sharma, R., et al. (2023). "DRPBind: prediction of DNA, RNA and protein binding residues in intrinsically disordered protein sequences." 2023.2003.2020.533427.
