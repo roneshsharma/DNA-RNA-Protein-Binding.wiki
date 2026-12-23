@@ -22,7 +22,7 @@ AUC performances of the predictors:
 [Test data](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/TestDataset.txt)   
 
 ### **OUTPUT**
-[DRPbindv2_ouput](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DRPbindv2_ouput.txt)     
+[DRPbindv2_ouput](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/DRPbind_ouput.txt)     
 
 
 ### **CITATION**
