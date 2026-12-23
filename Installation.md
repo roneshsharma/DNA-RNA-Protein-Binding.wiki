@@ -11,7 +11,7 @@ To install DRPBindv2 on Ubuntu system
                  cd DRPBindv2
 
 # **Usage:**
-In Ubuntu terminal type: matlab -nodisplay < Start_Prediction.m    
+In Ubuntu terminal type: matlab -nodisplay < Start_Prediction_new.m    
 Or open and simulate 'Start_Prediction_new.m' from MATLAB GUI.
 
 # **Input files:** 
