@@ -1,18 +1,20 @@
 **DRPBind – Prediction of DNA, RNA and Protein binding residues in Intrinsically disordered protein sequence**
 
-Ronesh Sharma<sup>1</sup>,  Tatsuhiko Tsunoda<sup>2,3,4</sup> and Alok Sharma<sup>2,3,5,*</sup>  
+Ronesh Sharma<sup>1</sup>, Piero Carninci<sup>3,4</sup> and Alok Sharma<sup>4,5,6,7,*</sup>  
 1. School of Electrical and Electronics Engineering, Fiji National University, Suva, Fiji
-2. Laboratory of Medical Science Mathematics, RIKEN Center for Integrative Medical Sciences, Yokohama 230-0045, Japan
-3. Department of Medical Science Mathematics, Medical Research Institute, Tokyo Medical and Dental University (TMDU), Tokyo 113-8510, Japan
-4. Laboratory of Medical Science Mathematics, Department of Biological Sciences, Graduate School of Science, University of Tokyo, Tokyo 113-0033, Japan.
-5. Institute for Integrated and Intelligent Systems, Griffith University, Nathan, Brisbane, QLD, Australia
+2. School of Information and Communication Technology, Griffith University, 170 Kessels Rd, 4111 Brisbane, Australia
+3. Genomics Research Center, Functional Genomics Programme at Human Technopole, Milan, Italy
+4. RIKEN Center for Integrative Medical Sciences, 1-7-22 Suehiro-cho, Tsurumi, 230-0045 Yokohama, Japan
+5. Laboratory for Medical Science Mathematics, Department of Biological Sciences, School of Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, 113-0033 Tokyo, Japan
+6. Department of Computer Science and Engineering, College of Informatics, Korea University, 145 Anam-ro, 02841 Seoul, South Korea
+7. Centre for Sustainable Futures, University of the South Pacific, Suva, Fiji
+
 
 '*' To whom correspondence should be addressed.
 
 Email addresses:                   
 RS: [sharmaronesh@yahoo.com](mailto:sharmaronesh@yahoo.com)                                                      
-TT: [tsunoda@bs.s.u-tokyo.ac.jp](mailto:tsunoda@bs.s.u-tokyo.ac.jp)            
-AS: [alok.sharma@griffith.edu.au](mailto:alok.sharma@griffith.edu.au)
+
 
 **Overview of the prediction scheme**
 ![Figure 1](https://user-images.githubusercontent.com/20813691/169943302-3d8ddbb3-fba2-4690-86ce-c8bc94e40bf9.jpg)
