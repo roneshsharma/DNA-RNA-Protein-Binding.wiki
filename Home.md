@@ -3,7 +3,7 @@
 
 [Download DRPBindv2](https://zenodo.org/records/25520711).
 
-[Installation](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Installation)
+[Installation- readme file](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Installation)
 
 ### **Method**  
 [Overview of DRPBindv2](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/wiki/Method-for-DRPBind)
