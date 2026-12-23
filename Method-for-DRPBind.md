@@ -17,4 +17,4 @@ RS: [sharmaronesh@yahoo.com](mailto:sharmaronesh@yahoo.com)
 
 
 **Overview of the prediction scheme**
-![Figure 1](https://user-images.githubusercontent.com/20813691/169943302-3d8ddbb3-fba2-4690-86ce-c8bc94e40bf9.jpg)
+![Figure 1](https://github.com/roneshsharma/DNA-RNA-Protein-Binding/blob/main/Fig1.jpg)
